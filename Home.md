@@ -1,7 +1,7 @@
 # Muhammad Junaid
 
 ## Work
-From  at Ewaxal Company from 2017 to 2024
+Work at Ewaxal Company from 2017 to 2024
 Started freelancing on Fiverr in 2024
 
 ### Education
